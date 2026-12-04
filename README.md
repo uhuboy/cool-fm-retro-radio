@@ -2,7 +2,7 @@
 
 A small retro-style internet radio app for Android, streaming Coolism Radio from coolism.net. Written in plain Java with no third-party libraries.
 
-![screenshot](screenshot.png)
+![screenshot](screenshot.jpg)
 
 ## Features
 
